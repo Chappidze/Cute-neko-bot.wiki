@@ -1,1 +1,0 @@
-In this wiki you can find info anouth the bot, abouth they Update and more!
